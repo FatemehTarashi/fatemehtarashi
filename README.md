@@ -12,7 +12,7 @@
 
 <img src="https://img.shields.io/badge/01-Algebra-2563eb?style=flat-square" alt="01 - Algebra" /> &nbsp;<b>Symbolic & Algebraic Computation</b>
 
-- **Macaulay2 Contributor:** Core [`SuperLinearAlgebra`](https://faculty.math.illinois.edu/Macaulay2/doc/Macaulay2-1.18/share/doc/Macaulay2/SuperLinearAlgebra/html/index.html) ([source](https://github.com/FatemehTarashi/SuperAlgebra)) for superalgebras.
+- **Macaulay2 Contributor:** Core [`SuperLinearAlgebra`](https://faculty.math.illinois.edu/Macaulay2/doc/Macaulay2-1.18/share/doc/Macaulay2/SuperLinearAlgebra/html/index.html) ([source](https://github.com/Macaulay2/M2/blob/development/M2/Macaulay2/packages/SuperLinearAlgebra.m2)) for superalgebras.
 - **Package Co-Author:** [`AlgebraicOptimization`](https://github.com/Macaulay2/Workshop-2020-Cleveland/tree/ISSAC-AlgOpt/alg-stat/AlgebraicOptimization) (optimization & ML degrees, tests).
 - **Publication:** *Algebraic Optimization Degree*, [ACM CCA / ISSAC 2020](https://github.com/Macaulay2/Workshop-2020-Cleveland/tree/ISSAC-AlgOpt/alg-stat/AlgebraicOptimization).
 
